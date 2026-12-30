@@ -2,10 +2,10 @@
   "platform": "windows",
   "env": "dev",
   "version": "1.1.0",
-  "build": 202,
-  "url": "https://github.com/mogalala/onestep-kds-releases/releases/download/dev-windows-1.1.0-b202/OneStepKDS-Dev-Setup-1.1.0.exe",
-  "size_bytes": 13993136,
-  "sha256": "ad9e266a4b2fbb20e24e7e79d283d1a689b7070ed22c9409a6a8c4cad42ce2bf",
-  "published_at": "2026-12-30T21:41:03Z",
+  "build": 203,
+  "url": "https://github.com/mogalala/onestep-kds-releases/releases/download/dev-windows-1.1.0-b203/OneStepKDS-Dev-Setup-1.1.0.exe",
+  "size_bytes": 13993217,
+  "sha256": "5b9315e149ad71bf374f76091b0eb2bed6ea64116100ba0fd3b4bd78981e1188",
+  "published_at": "2026-12-30T22:06:33Z",
   "min_supported_build": 0
 }
