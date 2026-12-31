@@ -1,0 +1,11 @@
+{
+  "platform": "windows",
+  "env": "prod",
+  "version": "1.1.0",
+  "build": 216,
+  "url": "https://github.com/mogalala/onestep-kds-releases/releases/download/prod-windows-1.1.0-b216/OneStepKDS-Setup-1.1.0.exe",
+  "size_bytes": 13993093,
+  "sha256": "db45cab2def0818069c58d1402ac8f1111042680ef6421756cec956f635f6377",
+  "published_at": "2026-12-31T20:27:09Z",
+  "min_supported_build": 0
+}
